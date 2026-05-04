@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoonseok Son — University of Notre Dame</title>
+<meta name="description" content="Yoonseok Son is an Assistant Professor of IT, Analytics, and Operations at the Mendoza College of Business, University of Notre Dame.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --ink-muted: #767676;
+    --paper: #fdfcf9;
+    --rule: #d8d4cc;
+    --accent: #6b1d1d;
+    --serif: 'EB Garamond', 'Times New Roman', Georgia, serif;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.65;
+    color: var(--ink);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  /* Header */
+  header {
+    padding: 80px 0 48px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .name {
+    font-family: var(--serif);
+    font-size: 44px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+    line-height: 1.15;
+  }
+
+  .name-kr {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--ink-soft);
+    margin-bottom: 24px;
+    font-style: italic;
+  }
+
+  .title-line {
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+
+  .title-line strong {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* Navigation */
+  nav {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--rule);
+    position: sticky;
+    top: 0;
+    background: var(--paper);
+    z-index: 10;
+  }
+
+  nav ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-soft);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    transition: color 0.2s ease;
+    padding-bottom: 2px;
+    border-bottom: 1px solid transparent;
+  }
+
+  nav a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+  }
+
+  /* Sections */
+  section {
+    padding: 64px 0 32px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  section:last-of-type {
+    border-bottom: none;
+  }
+
+  h2 {
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--ink-muted);
+    margin-bottom: 32px;
+  }
+
+  h3 {
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: var(--ink);
+  }
+
+  p {
+    margin-bottom: 18px;
+    color: var(--ink-soft);
+  }
+
+  p strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+  }
+
+  a:hover {
+    border-bottom-color: var(--accent);
+  }
+
+  /* Research interests */
+  .interests {
+    list-style: none;
+    columns: 2;
+    column-gap: 48px;
+    margin-top: 16px;
+  }
+
+  .interests li {
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--ink-soft);
+    padding: 6px 0;
+    break-inside: avoid;
+  }
+
+  .interests li::before {
+    content: "—  ";
+    color: var(--accent);
+  }
+
+  /* Publications */
+  .pub {
+    padding: 20px 0;
+    border-bottom: 1px dotted var(--rule);
+  }
+
+  .pub:last-child {
+    border-bottom: none;
+  }
+
+  .pub-title {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.4;
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+
+  .pub-authors {
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--ink-soft);
+    margin-bottom: 4px;
+  }
+
+  .pub-authors em {
+    color: var(--ink);
+    font-style: normal;
+    font-weight: 500;
+    border-bottom: 1px solid var(--ink);
+  }
+
+  .pub-venue {
+    font-family: var(--serif);
+    font-size: 15px;
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+
+  .pub-status {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-left: 8px;
+    padding: 2px 8px;
+    border: 1px solid var(--accent);
+    border-radius: 2px;
+  }
+
+  /* News */
+  .news-item {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 24px;
+    padding: 14px 0;
+    border-bottom: 1px dotted var(--rule);
+    align-items: baseline;
+  }
+
+  .news-item:last-child { border-bottom: none; }
+
+  .news-date {
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .news-text {
+    font-size: 17px;
+    color: var(--ink-soft);
+  }
+
+  /* Teaching */
+  .course {
+    padding: 16px 0;
+    border-bottom: 1px dotted var(--rule);
+  }
+
+  .course:last-child { border-bottom: none; }
+
+  .course-title {
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+
+  .course-meta {
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+
+  /* Contact */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 16px 24px;
+    font-family: var(--sans);
+    font-size: 15px;
+  }
+
+  .contact-grid dt {
+    color: var(--ink-muted);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 500;
+    padding-top: 2px;
+  }
+
+  .contact-grid dd { color: var(--ink-soft); }
+
+  /* Footer */
+  footer {
+    padding: 48px 0 64px;
+    text-align: center;
+    border-top: 1px solid var(--rule);
+    margin-top: 32px;
+  }
+
+  footer p {
+    font-family: var(--sans);
+    font-size: 12px;
+    color: var(--ink-muted);
+    letter-spacing: 0.05em;
+  }
+
+  /* Drop-cap on bio */
+  .bio-first::first-letter {
+    font-family: var(--serif);
+    font-size: 56px;
+    font-weight: 500;
+    float: left;
+    line-height: 0.9;
+    margin: 8px 8px 0 0;
+    color: var(--accent);
+  }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    .container { padding: 0 22px; }
+    header { padding: 56px 0 36px; }
+    .name { font-size: 34px; }
+    .name-kr { font-size: 19px; }
+    section { padding: 48px 0 24px; }
+    nav ul { gap: 20px; }
+    .interests { columns: 1; }
+    .news-item { grid-template-columns: 1fr; gap: 4px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 4px 0; }
+    .contact-grid dt { padding-top: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1 class="name">Yoonseok Son</h1>
+    <div class="name-kr">손윤석</div>
+    <div class="title-line">
+      <strong>Assistant Professor</strong> &nbsp;·&nbsp; IT, Analytics, and Operations<br>
+      Mendoza College of Business &nbsp;·&nbsp; University of Notre Dame
+    </div>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="bio-first">I am an Assistant Professor of IT, Analytics, and Operations at the Mendoza College of Business, University of Notre Dame, where I have been on the faculty since 2020. I received my PhD in IT Management from KAIST Business School, advised by Professor Wonseok Oh, and my BS in Industrial &amp; Systems Engineering from KAIST.</p>
+    <p>My research examines how digital platforms, artificial intelligence, and emerging technologies reshape consumer behavior, firm strategy, and market outcomes. I draw on causal-inference methods — including difference-in-differences, synthetic control, GMM, and panel-data techniques — to study questions in influencer marketing, e-commerce, AI policy, and human–AI collaboration.</p>
+    <p>Beyond academic work, I write Korean-language columns on AI and information technology for general audiences, with a focus on comparing global and Korean cases.</p>
+    <p style="margin-top: 28px;">
+      <a href="#" download>Curriculum Vitae (PDF)</a> &nbsp;·&nbsp;
+      <a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar</a> &nbsp;·&nbsp;
+      <a href="#" target="_blank" rel="noopener">SSRN</a>
+    </p>
+  </section>
+
+  <section id="research">
+    <h2>Research Interests</h2>
+    <ul class="interests">
+      <li>Influencer Marketing</li>
+      <li>E-commerce &amp; Digital Platforms</li>
+      <li>AI &amp; Chatbot Policy</li>
+      <li>Human–AI Collaboration</li>
+      <li>Generative AI in Markets</li>
+      <li>Causal Inference Methods</li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Selected Publications &amp; Working Papers</h2>
+
+    <div class="pub">
+      <div class="pub-title">Title of First Paper Goes Here: A Subtitle With More Detail</div>
+      <div class="pub-authors"><em>Son, Y.</em>, Coauthor, A., &amp; Coauthor, B.</div>
+      <div class="pub-venue">Journal Name, Volume(Issue), Pages.</div>
+    </div>
+
+    <div class="pub">
+      <div class="pub-title">Second Paper Title — On Some Important Topic in Information Systems</div>
+      <div class="pub-authors">Coauthor, A., <em>Son, Y.</em>, &amp; Coauthor, B.</div>
+      <div class="pub-venue">Journal Name, Volume(Issue), Pages.</div>
+    </div>
+
+    <div class="pub">
+      <div class="pub-title">Third Paper Title: Subtitle Describing the Contribution</div>
+      <div class="pub-authors"><em>Son, Y.</em> &amp; Coauthor, A.</div>
+      <div class="pub-venue">Journal Name, Volume(Issue), Pages.</div>
+    </div>
+
+    <div class="pub">
+      <div class="pub-title">Working Paper Title — Some Topic in AI and Markets</div>
+      <div class="pub-authors"><em>Son, Y.</em>, Coauthor, A., &amp; Coauthor, B.</div>
+      <div class="pub-venue">Working Paper. <span class="pub-status">Under Review</span></div>
+    </div>
+
+    <div class="pub">
+      <div class="pub-title">Another Working Paper on Influencer Marketing and Consumer Behavior</div>
+      <div class="pub-authors"><em>Son, Y.</em> &amp; Coauthor, A.</div>
+      <div class="pub-venue">Working Paper. <span class="pub-status">Revise &amp; Resubmit</span></div>
+    </div>
+
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+
+    <div class="course">
+      <div class="course-title">AI and Global Business</div>
+      <div class="course-meta">Mendoza College of Business · Undergraduate</div>
+    </div>
+
+    <div class="course">
+      <div class="course-title">Course Title Two</div>
+      <div class="course-meta">Mendoza College of Business · MBA</div>
+    </div>
+
+    <div class="course">
+      <div class="course-title">Course Title Three</div>
+      <div class="course-meta">Mendoza College of Business · Undergraduate</div>
+    </div>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+
+    <div class="news-item">
+      <div class="news-date">May 2026</div>
+      <div class="news-text">Selected for the <a href="https://poetsandquants.com" target="_blank" rel="noopener">Poets &amp; Quants 40-Under-40 Best Graduate Business Professors</a> for 2026.</div>
+    </div>
+
+    <div class="news-item">
+      <div class="news-date">Apr 2026</div>
+      <div class="news-text">Research seminar visit to American University, Washington, D.C.</div>
+    </div>
+
+    <div class="news-item">
+      <div class="news-date">Mar 2026</div>
+      <div class="news-text">New working paper on AI washing and generative AI market signaling now available.</div>
+    </div>
+
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <dl class="contact-grid">
+      <dt>Office</dt>
+      <dd>Mendoza College of Business<br>University of Notre Dame<br>Notre Dame, IN 46556</dd>
+
+      <dt>Email</dt>
+      <dd><a href="mailto:yson@nd.edu">yson [at] nd [dot] edu</a></dd>
+
+      <dt>Office</dt>
+      <dd>Room number, Mendoza Hall</dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p>© 2026 Yoonseok Son · Last updated May 2026</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
